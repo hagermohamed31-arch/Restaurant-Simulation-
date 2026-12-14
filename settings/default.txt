@@ -1,0 +1,11 @@
+seed 42
+totalOrders 15
+maxArrivals 3
+numNormalChefs 2
+numVegChefs 2
+normalChefSpeed 2
+vegChefSpeed 2
+ordersBeforeBreak 3
+normalBreakDuration 2
+vegBreakDuration 2
+autoPromotionLimit 5
